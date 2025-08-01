@@ -1,0 +1,376 @@
+%CMF
+# %PSECTS Section
+# For each object file, details of its psects are enumerated here.
+# The begining of the section is indicated by %PSECTS.  The first
+# line indicates the name of the first object file, e.g.
+#    $foo.obj
+# Each line that follows describes a psect in that object file, until
+# the next object file.  The lines that describe a psect have the
+# format:
+#    <psect name> <class name> <space> <link address> <load addresses> <length> <delta> <reloc>
+# All addresses and the length are given in unqualified hexadecimal
+# in delta units.  Any other numeric values are decimal.
+%PSECTS
+$build/default/production/goround_light.o
+main CODE 0 30 30 75 2 1
+intentry CODE 0 4 4 2C 2 1
+reset_vec CODE 0 0 0 3 2 1
+CommonVar COMMON 1 70 70 5 1 1
+config CONFIG 0 8007 8007 5 2 1
+# %UNUSED Section
+# This section enumerates the unused ranges of each CLASS. Each entry
+# is described on a single line as follows:
+#    <class name> <range> <delta>
+# Addresses given in the range are in hexadecimal and units of delta.
+%UNUSED
+RAM 20-6F 1
+RAM A0-EF 1
+RAM 120-16F 1
+RAM 1A0-1EF 1
+RAM 220-26F 1
+RAM 2A0-2EF 1
+RAM 320-32F 1
+BANK0 20-6F 1
+BANK1 A0-EF 1
+BANK2 120-16F 1
+BANK3 1A0-1EF 1
+BANK4 220-26F 1
+BANK5 2A0-2EF 1
+BANK6 320-32F 1
+CONST 3-3 2
+CONST A5-FFF 2
+ENTRY 3-3 2
+ENTRY A5-FFF 2
+IDLOC 8000-8003 2
+SFR10 500-56F 1
+SFR11 580-5EF 1
+SFR12 600-66F 1
+SFR13 680-6EF 1
+SFR14 700-76F 1
+SFR15 780-7EF 1
+SFR16 800-86F 1
+SFR17 880-8EF 1
+SFR18 900-96F 1
+SFR19 980-9EF 1
+SFR20 A00-A6F 1
+SFR21 A80-AEF 1
+SFR22 B00-B6F 1
+SFR23 B80-BEF 1
+SFR24 C00-C6F 1
+SFR25 C80-CEF 1
+SFR26 D00-D6F 1
+SFR27 D80-DEF 1
+SFR28 E00-E6F 1
+SFR29 E80-EEF 1
+SFR30 F00-F6F 1
+SFR31 F80-FEF 1
+CODE 3-3 2
+CODE A5-FFF 2
+SFR0 6-7 1
+SFR3 180-19F 1
+SFR4 200-21F 1
+SFR5 280-29F 1
+SFR6 300-31F 1
+SFR7 380-3EF 1
+SFR8 400-46F 1
+SFR9 480-4EF 1
+BIGRAM 2000-21EF 1
+COMMON 75-7F 1
+EEDATA F000-F0FF 2
+STRCODE 3-3 2
+STRCODE A5-FFF 2
+STRING 3-3 2
+STRING A5-FFF 2
+# %LINETAB Section
+# This section enumerates the file/line to address mappings.
+# The beginning of the section is indicated by %LINETAB.
+# The first line indicates the name of the first object file, e.g.
+#   $foo.obj
+# Each line that follows describes a single mapping until the next
+# object file.  Mappings have the following format:
+#    <address> <psect name> <class name> ><line number>:<file name>
+# The address is absolute and given given in unqualified hex 
+# in delta units of the psect. All mappings within an object file
+# are in ascending order of addresses.
+# All other numeric values are in decimal.
+%LINETAB
+$build/default/production/goround_light.o
+30 main CODE >113:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+31 main CODE >114:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+32 main CODE >115:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+33 main CODE >116:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+34 main CODE >117:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+35 main CODE >118:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+36 main CODE >120:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+37 main CODE >121:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+38 main CODE >122:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+39 main CODE >125:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+3A main CODE >126:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+3B main CODE >127:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+3C main CODE >128:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+3D main CODE >129:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+3E main CODE >130:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+3F main CODE >132:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+40 main CODE >133:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+41 main CODE >134:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+42 main CODE >137:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+43 main CODE >138:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+44 main CODE >139:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+45 main CODE >141:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+46 main CODE >142:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+47 main CODE >143:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+48 main CODE >146:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+49 main CODE >147:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+4A main CODE >148:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+4B main CODE >150:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+4C main CODE >151:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+4D main CODE >152:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+4E main CODE >156:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+4F main CODE >157:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+50 main CODE >158:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+51 main CODE >159:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+52 main CODE >160:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+53 main CODE >161:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+54 main CODE >164:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+55 main CODE >165:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+56 main CODE >166:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+57 main CODE >168:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+58 main CODE >169:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+59 main CODE >173:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+5A main CODE >174:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+5B main CODE >175:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+5C main CODE >176:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+5D main CODE >178:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+5E main CODE >179:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+5F main CODE >180:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+60 main CODE >183:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+61 main CODE >187:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+62 main CODE >188:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+63 main CODE >189:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+64 main CODE >192:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+65 main CODE >193:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+66 main CODE >194:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+67 main CODE >195:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+68 main CODE >198:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+69 main CODE >199:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+6A main CODE >200:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+6B main CODE >201:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+6C main CODE >202:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+6D main CODE >203:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+6E main CODE >204:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+6F main CODE >207:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+70 main CODE >208:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+71 main CODE >210:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+72 main CODE >211:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+73 main CODE >212:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+74 main CODE >213:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+75 main CODE >214:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+76 main CODE >215:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+77 main CODE >216:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+78 main CODE >217:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+79 main CODE >218:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+7A main CODE >220:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+7B main CODE >221:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+7C main CODE >224:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+7D main CODE >225:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+7E main CODE >226:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+7F main CODE >227:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+80 main CODE >228:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+81 main CODE >230:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+82 main CODE >231:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+83 main CODE >232:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+84 main CODE >233:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+85 main CODE >234:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+86 main CODE >235:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+87 main CODE >236:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+88 main CODE >237:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+89 main CODE >238:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+8A main CODE >240:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+8B main CODE >241:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+8C main CODE >243:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+8D main CODE >246:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+8E main CODE >247:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+8F main CODE >248:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+90 main CODE >249:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+91 main CODE >250:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+92 main CODE >253:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+93 main CODE >254:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+94 main CODE >255:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+95 main CODE >256:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+96 main CODE >257:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+97 main CODE >258:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+98 main CODE >259:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+99 main CODE >260:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+9A main CODE >261:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+9B main CODE >262:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+9C main CODE >263:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+9D main CODE >266:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+9E main CODE >267:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+9F main CODE >268:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+A0 main CODE >269:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+A1 main CODE >270:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+A2 main CODE >271:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+A3 main CODE >272:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+A4 main CODE >273:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+8007 config CONFIG >19:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+8008 config CONFIG >20:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+8009 config CONFIG >21:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+800A config CONFIG >22:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+800B config CONFIG >23:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+0 reset_vec CODE >27:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+4 intentry CODE >41:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+5 intentry CODE >42:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+6 intentry CODE >43:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+7 intentry CODE >47:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+8 intentry CODE >45:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+9 intentry CODE >46:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+A intentry CODE >48:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+B intentry CODE >50:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+C intentry CODE >49:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+D intentry CODE >51:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+E intentry CODE >54:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+F intentry CODE >55:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+10 intentry CODE >57:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+11 intentry CODE >58:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+12 intentry CODE >59:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+13 intentry CODE >60:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+14 intentry CODE >62:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+15 intentry CODE >63:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+16 intentry CODE >64:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+17 intentry CODE >67:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+18 intentry CODE >70:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+19 intentry CODE >71:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+1A intentry CODE >72:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+1B intentry CODE >73:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+1C intentry CODE >74:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+1D intentry CODE >75:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+1E intentry CODE >76:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+1F intentry CODE >77:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+20 intentry CODE >80:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+21 intentry CODE >81:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+22 intentry CODE >82:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+23 intentry CODE >83:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+24 intentry CODE >84:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+25 intentry CODE >86:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+26 intentry CODE >87:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+27 intentry CODE >88:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+28 intentry CODE >89:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+29 intentry CODE >90:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+2A intentry CODE >92:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+2B intentry CODE >93:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+2C intentry CODE >94:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+2D intentry CODE >95:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+2E intentry CODE >96:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+2F intentry CODE >100:E:\study\seed_study\project\GOROUND_DIGLED\Goround_Light.X\goround_light.s
+# %SYMTAB Section
+# An enumeration of all symbols in the program.
+# The beginning of the section is indicated by %SYMTAB.
+# Each line describes a single symbol as follows:
+#    <label> <value> [-]<load-adj> <class> <space> <psect> <file-name>
+# The value and load-adj are both in unqualified hexadecimal.
+# All other numeric values are in decimal.  The load-adj is the
+# quantity one needs to add to the symbol value in order to obtain the load
+# address of the symbol.  This value may be signed. If the symbol
+# was defined in a psect then <psect> will be "-". File-name
+# is the name of the object file in which the symbol was defined.
+%SYMTAB
+__Hspace_0 800C 0 ABS 0 - -
+__Hspace_1 75 0 ABS 0 - -
+__Hspace_3 0 0 ABS 0 - -
+__Heeprom_data 0 0 EEDATA 3 eeprom_data -
+__Hudata_bank0 0 0 ABS 0 udata_bank0 -
+__Hudata_bank1 0 0 ABS 0 udata_bank1 -
+__Hudata_bank2 0 0 ABS 0 udata_bank2 -
+__Hudata_bank3 0 0 ABS 0 udata_bank3 -
+__Hudata_bank4 0 0 ABS 0 udata_bank4 -
+__Hudata_bank5 0 0 ABS 0 udata_bank5 -
+__Hudata_bank6 0 0 ABS 0 udata_bank6 -
+__L__absolute__ 0 0 ABS 0 __absolute__ -
+_main 60 0 CODE 0 main build/default/production/goround_light.o
+__Hpowerup 0 0 CODE 0 powerup -
+__Hfunctab 0 0 ENTRY 0 functab -
+__Hpa_nodes0 0 0 ABS 0 pa_nodes0 -
+__Lpa_nodes0 0 0 ABS 0 pa_nodes0 -
+start_initialization 0 0 CODE 0 cinit build/default/production/goround_light.o
+__Hcinit 0 0 CODE 0 cinit -
+__Hedata 0 0 ABS 0 edata -
+__Hidloc 0 0 ABS 0 idloc -
+__Hudata 0 0 ABS 0 udata -
+__Hconfig 0 0 ABS 0 config -
+__Lcinit 0 0 CODE 0 cinit -
+__Ledata 0 0 ABS 0 edata -
+__Lidloc 0 0 ABS 0 idloc -
+__Ludata 0 0 ABS 0 udata -
+__Hcode 0 0 ABS 0 code -
+__Hdata 0 0 ABS 0 data -
+__Hinit 0 0 ABS 0 init -
+__Hmain 0 0 ABS 0 main -
+__Lcode 0 0 ABS 0 code -
+__Ldata 0 0 ABS 0 data -
+__Linit 0 0 ABS 0 init -
+__Lmain 0 0 ABS 0 main -
+__S0 800C 0 ABS 0 - -
+__S1 75 0 ABS 0 - -
+__S3 0 0 ABS 0 - -
+__Lintentry 8 0 CODE 0 intentry -
+reset_vec 0 0 CODE 0 reset_vec build/default/production/goround_light.o
+__Lconfig 0 0 ABS 0 config -
+__Lspace_0 0 0 ABS 0 - -
+__Lspace_1 0 0 ABS 0 - -
+__Lspace_3 0 0 ABS 0 - -
+__Lend_init 0 0 ABS 0 end_init -
+__Hintentry 60 0 CODE 0 intentry -
+__Hreset_vec 6 0 CODE 0 reset_vec -
+__Lpowerup 0 0 CODE 0 powerup -
+__Leeprom_data 0 0 EEDATA 3 eeprom_data -
+__Ludata_bank0 0 0 ABS 0 udata_bank0 -
+__Ludata_bank1 0 0 ABS 0 udata_bank1 -
+__Ludata_bank2 0 0 ABS 0 udata_bank2 -
+__Ludata_bank3 0 0 ABS 0 udata_bank3 -
+__Ludata_bank4 0 0 ABS 0 udata_bank4 -
+__Ludata_bank5 0 0 ABS 0 udata_bank5 -
+__Ludata_bank6 0 0 ABS 0 udata_bank6 -
+__H__absolute__ 0 0 ABS 0 __absolute__ -
+__Lreset_vec 0 0 CODE 0 reset_vec -
+__Lfunctab 0 0 ENTRY 0 functab -
+__HCommonVar 0 0 ABS 0 CommonVar -
+__Hend_init 0 0 ABS 0 end_init -
+__Hudata_shr 0 0 ABS 0 udata_shr -
+__LCommonVar 0 0 ABS 0 CommonVar -
+__Ludata_shr 0 0 ABS 0 udata_shr -
+# %SPLITSTAB Section
+# This section enumerates all the psect splits performed by the assembler.
+# The beginning of the section is indicated by %SPLITSTAB.
+# Each line is a record a particular split, where the parent psect is on
+# the left and the child on the right.  Note that a child psect is always
+# split form the top of the parent psect. All splits from a given parent
+# are listed in the order in which they occurred.
+%SPLITSTAB
+# %DABS Section
+# This section contains a table of all usuage of the assember
+# directive DABS in the program. Each line has the following format:
+#   <name> <space> <address> <size>
+# If the DABS was originally labelled then that shall be <name>,
+# otherwise name will be "-".  The <space> number is in decimal.
+# <address> and <size> are in byte units as unqaulified hexadecimal
+%DABS
+# %SEGMENTS Section
+# This sections enumerates the segments of the program.  Each segment
+# is described on a single line as follows:
+#    <name> <space> <link address> <file address> <size> <delta>
+# Addresses and size are in unqualified hexadecimal.  The link address
+# and size are in units of delta. The file address is in units of bytes.
+# All other numeric quantities are in decimal.
+%SEGMENTS
+intentry 0 4 8 A1 2
+reset_vec 0 0 0 3 2
+CommonVar 1 70 70 5 1
+config 0 8007 1000E 5 2
+# %NOTES Section
+# This section contains data of all the note-psects.  The beginning of the section
+# is indicated by %NOTES. The first line indicates the name and decimal
+# byte-length of the first note-psect, e.g.
+#   $codecov_info_hdr 16
+# Each line that follows contains the byte-data of the psect in hexadecimal as a
+# space-separated list. These lines are limited to 16 bytes of data.
+%NOTES

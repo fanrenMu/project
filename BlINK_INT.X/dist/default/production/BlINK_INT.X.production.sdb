@@ -1,0 +1,85 @@
+[p GLOBOPT AUTOSTATIC IEEE_DBL IEEE_FLT PIC14 PIC14E ]
+[d version 1.1 ]
+[d edition pro ]
+[d chip 16F18854 ]
+[d frameptr 6 ]
+"53 E:\study\seed_study\project\BlINK_INT.X\blink_int.c
+[v _IO_init IO_init `(v  1 e 1 0 ]
+"69
+[v _int_init int_init `(v  1 e 1 0 ]
+"74
+[v _Timer_init Timer_init `(v  1 e 1 0 ]
+"81
+[v _toggle_PORTC toggle_PORTC `(v  1 e 1 0 ]
+"85
+[v _irs_routine irs_routine `II(v  1 e 1 0 ]
+"97
+[v _main main `(v  1 e 1 0 ]
+"10 C:\Program Files\Microchip\xc8\v3.00\pic\sources\c99\common\sprcadd.c
+[v ___fladd __fladd `(d  1 e 4 0 ]
+"4 C:\Program Files\Microchip\xc8\v3.00\pic\sources\c99\common\Umul8_16.c
+[v __Umul8_16 _Umul8_16 `(ui  1 e 2 0 ]
+"6 C:\Program Files\Microchip\xc8\v3.00\pic\sources\c99\pic\__eeprom.c
+[v ___eecpymem __eecpymem `(v  1 e 1 0 ]
+"39
+[v ___memcpyee __memcpyee `(v  1 e 1 0 ]
+"349 E:/tools/MPLAB_X_IDE/packs/Microchip/PIC16F1xxxx_DFP/1.26.410/xc8\pic\include\proc/pic16f18854.h
+[v _INTCON INTCON `VEuc  1 e 1 @11 ]
+"382
+[v _PORTA PORTA `VEuc  1 e 1 @12 ]
+"506
+[v _PORTC PORTC `VEuc  1 e 1 @14 ]
+"589
+[v _TRISA TRISA `VEuc  1 e 1 @17 ]
+"713
+[v _TRISC TRISC `VEuc  1 e 1 @19 ]
+"775
+[v _LATA LATA `VEuc  1 e 1 @22 ]
+"899
+[v _LATC LATC `VEuc  1 e 1 @24 ]
+"961
+[v _TMR0L TMR0L `VEuc  1 e 1 @28 ]
+"1099
+[v _TMR0H TMR0H `VEuc  1 e 1 @29 ]
+"1353
+[v _T0CON0 T0CON0 `VEuc  1 e 1 @30 ]
+"1418
+[v _T0CON1 T0CON1 `VEuc  1 e 1 @31 ]
+"20987
+[v _PIR0 PIR0 `VEuc  1 e 1 @1804 ]
+"21409
+[v _PIE0 PIE0 `VEuc  1 e 1 @1814 ]
+"32677
+[v _ANSELA ANSELA `VEuc  1 e 1 @3896 ]
+"33917
+[v _ANSELC ANSELC `VEuc  1 e 1 @3918 ]
+"97 E:\study\seed_study\project\BlINK_INT.X\blink_int.c
+[v _main main `(v  1 e 1 0 ]
+{
+"106
+} 0
+"69
+[v _int_init int_init `(v  1 e 1 0 ]
+{
+"72
+} 0
+"74
+[v _Timer_init Timer_init `(v  1 e 1 0 ]
+{
+"79
+} 0
+"53
+[v _IO_init IO_init `(v  1 e 1 0 ]
+{
+"67
+} 0
+"85
+[v _irs_routine irs_routine `II(v  1 e 1 0 ]
+{
+"95
+} 0
+"81
+[v _toggle_PORTC toggle_PORTC `(v  1 e 1 0 ]
+{
+"83
+} 0

@@ -1,0 +1,430 @@
+%CMF
+# %PSECTS Section
+# For each object file, details of its psects are enumerated here.
+# The begining of the section is indicated by %PSECTS.  The first
+# line indicates the name of the first object file, e.g.
+#    $foo.obj
+# Each line that follows describes a psect in that object file, until
+# the next object file.  The lines that describe a psect have the
+# format:
+#    <psect name> <class name> <space> <link address> <load addresses> <length> <delta> <reloc>
+# All addresses and the length are given in unqualified hexadecimal
+# in delta units.  Any other numeric values are decimal.
+%PSECTS
+$build/default/production/Key_Board2.o
+udata RAM 1 20 20 3 1 1
+main CODE 0 23 23 B9 2 1
+intentry CODE 0 4 4 1F 2 1
+reset_vec CODE 0 0 0 3 2 1
+CommonVar COMMON 1 70 70 C 1 1
+config CONFIG 0 8007 8007 5 2 1
+# %UNUSED Section
+# This section enumerates the unused ranges of each CLASS. Each entry
+# is described on a single line as follows:
+#    <class name> <range> <delta>
+# Addresses given in the range are in hexadecimal and units of delta.
+%UNUSED
+RAM 23-6F 1
+RAM A0-EF 1
+RAM 120-16F 1
+RAM 1A0-1EF 1
+RAM 220-26F 1
+RAM 2A0-2EF 1
+RAM 320-32F 1
+BANK0 23-6F 1
+BANK1 A0-EF 1
+BANK2 120-16F 1
+BANK3 1A0-1EF 1
+BANK4 220-26F 1
+BANK5 2A0-2EF 1
+BANK6 320-32F 1
+CONST 3-3 2
+CONST DC-FFF 2
+ENTRY 3-3 2
+ENTRY DC-FFF 2
+IDLOC 8000-8003 2
+SFR10 500-56F 1
+SFR11 580-5EF 1
+SFR12 600-66F 1
+SFR13 680-6EF 1
+SFR14 700-76F 1
+SFR15 780-7EF 1
+SFR16 800-86F 1
+SFR17 880-8EF 1
+SFR18 900-96F 1
+SFR19 980-9EF 1
+SFR20 A00-A6F 1
+SFR21 A80-AEF 1
+SFR22 B00-B6F 1
+SFR23 B80-BEF 1
+SFR24 C00-C6F 1
+SFR25 C80-CEF 1
+SFR26 D00-D6F 1
+SFR27 D80-DEF 1
+SFR28 E00-E6F 1
+SFR29 E80-EEF 1
+SFR30 F00-F6F 1
+SFR31 F80-FEF 1
+CODE 3-3 2
+CODE DC-FFF 2
+SFR0 6-7 1
+SFR4 200-21F 1
+SFR5 280-29F 1
+SFR6 300-31F 1
+SFR7 380-3EF 1
+SFR8 400-46F 1
+SFR9 480-4EF 1
+BIGRAM 2000-21EF 1
+COMMON 7C-7F 1
+EEDATA F000-F0FF 2
+STRCODE 3-3 2
+STRCODE DC-FFF 2
+STRING 3-3 2
+STRING DC-FFF 2
+# %LINETAB Section
+# This section enumerates the file/line to address mappings.
+# The beginning of the section is indicated by %LINETAB.
+# The first line indicates the name of the first object file, e.g.
+#   $foo.obj
+# Each line that follows describes a single mapping until the next
+# object file.  Mappings have the following format:
+#    <address> <psect name> <class name> ><line number>:<file name>
+# The address is absolute and given given in unqualified hex 
+# in delta units of the psect. All mappings within an object file
+# are in ascending order of addresses.
+# All other numeric values are in decimal.
+%LINETAB
+$build/default/production/Key_Board2.o
+23 main CODE >112:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+24 main CODE >116:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+25 main CODE >117:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+26 main CODE >118:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+27 main CODE >120:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+28 main CODE >121:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+29 main CODE >122:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+2A main CODE >124:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+2B main CODE >125:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+2C main CODE >126:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+2D main CODE >128:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+2E main CODE >129:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+2F main CODE >130:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+30 main CODE >132:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+31 main CODE >136:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+32 main CODE >137:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+33 main CODE >138:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+34 main CODE >139:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+35 main CODE >140:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+36 main CODE >141:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+37 main CODE >142:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+38 main CODE >143:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+39 main CODE >144:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+3A main CODE >145:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+3B main CODE >148:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+3C main CODE >149:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+3D main CODE >150:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+3E main CODE >151:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+3F main CODE >152:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+40 main CODE >153:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+41 main CODE >154:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+42 main CODE >155:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+43 main CODE >159:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+44 main CODE >163:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+45 main CODE >166:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+46 main CODE >167:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+47 main CODE >168:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+48 main CODE >169:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+49 main CODE >170:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+4A main CODE >171:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+4B main CODE >172:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+4C main CODE >175:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+4D main CODE >176:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+4E main CODE >177:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+4F main CODE >178:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+50 main CODE >179:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+51 main CODE >180:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+52 main CODE >181:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+53 main CODE >182:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+54 main CODE >183:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+55 main CODE >185:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+56 main CODE >186:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+57 main CODE >187:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+58 main CODE >189:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+59 main CODE >190:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+5A main CODE >191:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+5B main CODE >192:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+5C main CODE >193:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+5D main CODE >196:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+5E main CODE >200:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+5F main CODE >201:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+60 main CODE >202:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+61 main CODE >205:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+62 main CODE >206:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+63 main CODE >207:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+64 main CODE >208:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+65 main CODE >209:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+66 main CODE >210:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+67 main CODE >212:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+68 main CODE >213:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+69 main CODE >214:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+6A main CODE >215:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+6B main CODE >216:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+6C main CODE >217:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+6D main CODE >219:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+6E main CODE >220:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+6F main CODE >221:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+70 main CODE >222:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+71 main CODE >223:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+72 main CODE >224:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+73 main CODE >226:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+74 main CODE >229:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+75 main CODE >230:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+76 main CODE >233:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+77 main CODE >234:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+78 main CODE >236:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+79 main CODE >237:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+7A main CODE >238:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+7B main CODE >239:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+7C main CODE >240:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+7D main CODE >241:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+7E main CODE >242:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+7F main CODE >243:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+80 main CODE >245:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+81 main CODE >246:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+82 main CODE >248:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+83 main CODE >260:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+84 main CODE >261:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+85 main CODE >262:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+86 main CODE >263:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+87 main CODE >264:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+88 main CODE >267:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+89 main CODE >268:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+8A main CODE >269:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+8B main CODE >270:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+8C main CODE >271:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+8D main CODE >272:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+8E main CODE >273:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+8F main CODE >274:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+90 main CODE >275:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+91 main CODE >276:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+92 main CODE >277:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+93 main CODE >278:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+94 main CODE >279:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+95 main CODE >280:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+96 main CODE >281:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+97 main CODE >284:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+98 main CODE >285:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+99 main CODE >286:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+9A main CODE >287:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+9B main CODE >288:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+9C main CODE >289:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+9D main CODE >290:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+9E main CODE >291:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+9F main CODE >292:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+A0 main CODE >293:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+A1 main CODE >301:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+A2 main CODE >302:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+A3 main CODE >303:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+A4 main CODE >304:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+A5 main CODE >305:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+A6 main CODE >306:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+A7 main CODE >308:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+A8 main CODE >309:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+A9 main CODE >310:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+AA main CODE >313:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+AB main CODE >314:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+AC main CODE >315:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+AD main CODE >316:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+AE main CODE >317:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+AF main CODE >318:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+B0 main CODE >320:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+B1 main CODE >321:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+B2 main CODE >322:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+B3 main CODE >325:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+B4 main CODE >326:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+B5 main CODE >327:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+B6 main CODE >328:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+B7 main CODE >329:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+B8 main CODE >330:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+B9 main CODE >331:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+BA main CODE >332:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+BB main CODE >333:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+BC main CODE >335:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+BD main CODE >336:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+BE main CODE >339:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+BF main CODE >340:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+C0 main CODE >341:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+C1 main CODE >343:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+C2 main CODE >344:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+C3 main CODE >345:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+C4 main CODE >349:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+C5 main CODE >350:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+C6 main CODE >351:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+C7 main CODE >352:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+C8 main CODE >353:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+C9 main CODE >354:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+CA main CODE >357:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+CB main CODE >358:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+CC main CODE >359:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+CD main CODE >360:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+CE main CODE >361:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+CF main CODE >362:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+D0 main CODE >365:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+D1 main CODE >366:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+D2 main CODE >367:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+D3 main CODE >368:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+D4 main CODE >369:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+D5 main CODE >371:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+D6 main CODE >372:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+D7 main CODE >373:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+D8 main CODE >374:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+D9 main CODE >376:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+DA main CODE >377:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+DB main CODE >381:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+8007 config CONFIG >19:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+8008 config CONFIG >20:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+8009 config CONFIG >21:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+800A config CONFIG >22:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+800B config CONFIG >23:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+0 reset_vec CODE >27:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+4 intentry CODE >62:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+5 intentry CODE >54:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+6 intentry CODE >59:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+7 intentry CODE >61:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+8 intentry CODE >63:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+9 intentry CODE >65:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+A intentry CODE >64:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+B intentry CODE >66:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+C intentry CODE >68:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+D intentry CODE >69:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+E intentry CODE >72:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+F intentry CODE >73:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+10 intentry CODE >74:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+12 intentry CODE >80:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+13 intentry CODE >81:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+14 intentry CODE >82:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+15 intentry CODE >83:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+16 intentry CODE >84:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+18 intentry CODE >88:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+19 intentry CODE >89:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+1A intentry CODE >95:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+1B intentry CODE >93:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+1C intentry CODE >96:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+1D intentry CODE >97:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+1E intentry CODE >98:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+1F intentry CODE >99:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+20 intentry CODE >100:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+21 intentry CODE >102:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+22 intentry CODE >104:E:\study\seed_study\project\KEYBOARD2\KEYBOARD2.X\Key_Board2.s
+# %SYMTAB Section
+# An enumeration of all symbols in the program.
+# The beginning of the section is indicated by %SYMTAB.
+# Each line describes a single symbol as follows:
+#    <label> <value> [-]<load-adj> <class> <space> <psect> <file-name>
+# The value and load-adj are both in unqualified hexadecimal.
+# All other numeric values are in decimal.  The load-adj is the
+# quantity one needs to add to the symbol value in order to obtain the load
+# address of the symbol.  This value may be signed. If the symbol
+# was defined in a psect then <psect> will be "-". File-name
+# is the name of the object file in which the symbol was defined.
+%SYMTAB
+__Hspace_0 800C 0 ABS 0 - -
+__Hspace_1 7C 0 ABS 0 - -
+__Hspace_3 0 0 ABS 0 - -
+__Heeprom_data 0 0 EEDATA 3 eeprom_data -
+__Hudata_bank0 0 0 ABS 0 udata_bank0 -
+__Hudata_bank1 0 0 ABS 0 udata_bank1 -
+__Hudata_bank2 0 0 ABS 0 udata_bank2 -
+__Hudata_bank3 0 0 ABS 0 udata_bank3 -
+__Hudata_bank4 0 0 ABS 0 udata_bank4 -
+__Hudata_bank5 0 0 ABS 0 udata_bank5 -
+__Hudata_bank6 0 0 ABS 0 udata_bank6 -
+__L__absolute__ 0 0 ABS 0 __absolute__ -
+_main 46 0 CODE 0 main build/default/production/Key_Board2.o
+__Hpowerup 0 0 CODE 0 powerup -
+__Hfunctab 0 0 ENTRY 0 functab -
+__Hpa_nodes0 0 0 ABS 0 pa_nodes0 -
+__Lpa_nodes0 0 0 ABS 0 pa_nodes0 -
+start_initialization 0 0 CODE 0 cinit build/default/production/Key_Board2.o
+__Hcinit 0 0 CODE 0 cinit -
+__Hedata 0 0 ABS 0 edata -
+__Hidloc 0 0 ABS 0 idloc -
+__Hudata 0 0 ABS 0 udata -
+__Hconfig 0 0 ABS 0 config -
+__Lcinit 0 0 CODE 0 cinit -
+__Ledata 0 0 ABS 0 edata -
+__Lidloc 0 0 ABS 0 idloc -
+__Ludata 0 0 ABS 0 udata -
+__Hcode 0 0 ABS 0 code -
+__Hdata 0 0 ABS 0 data -
+__Hinit 0 0 ABS 0 init -
+__Hmain 0 0 ABS 0 main -
+__Lcode 0 0 ABS 0 code -
+__Ldata 0 0 ABS 0 data -
+__Linit 0 0 ABS 0 init -
+__Lmain 0 0 ABS 0 main -
+__S0 800C 0 ABS 0 - -
+__S1 7C 0 ABS 0 - -
+__S3 0 0 ABS 0 - -
+__Lintentry 8 0 CODE 0 intentry -
+reset_vec 0 0 CODE 0 reset_vec build/default/production/Key_Board2.o
+__Lconfig 0 0 ABS 0 config -
+__Lspace_0 0 0 ABS 0 - -
+__Lspace_1 0 0 ABS 0 - -
+__Lspace_3 0 0 ABS 0 - -
+__Lend_init 0 0 ABS 0 end_init -
+__Hintentry 46 0 CODE 0 intentry -
+__Hreset_vec 6 0 CODE 0 reset_vec -
+__Lpowerup 0 0 CODE 0 powerup -
+__Leeprom_data 0 0 EEDATA 3 eeprom_data -
+__Ludata_bank0 0 0 ABS 0 udata_bank0 -
+__Ludata_bank1 0 0 ABS 0 udata_bank1 -
+__Ludata_bank2 0 0 ABS 0 udata_bank2 -
+__Ludata_bank3 0 0 ABS 0 udata_bank3 -
+__Ludata_bank4 0 0 ABS 0 udata_bank4 -
+__Ludata_bank5 0 0 ABS 0 udata_bank5 -
+__Ludata_bank6 0 0 ABS 0 udata_bank6 -
+__H__absolute__ 0 0 ABS 0 __absolute__ -
+__Lreset_vec 0 0 CODE 0 reset_vec -
+__Lfunctab 0 0 ENTRY 0 functab -
+__HCommonVar 0 0 ABS 0 CommonVar -
+__Hend_init 0 0 ABS 0 end_init -
+__Hudata_shr 0 0 ABS 0 udata_shr -
+__LCommonVar 0 0 ABS 0 CommonVar -
+__Ludata_shr 0 0 ABS 0 udata_shr -
+# %SPLITSTAB Section
+# This section enumerates all the psect splits performed by the assembler.
+# The beginning of the section is indicated by %SPLITSTAB.
+# Each line is a record a particular split, where the parent psect is on
+# the left and the child on the right.  Note that a child psect is always
+# split form the top of the parent psect. All splits from a given parent
+# are listed in the order in which they occurred.
+%SPLITSTAB
+# %DABS Section
+# This section contains a table of all usuage of the assember
+# directive DABS in the program. Each line has the following format:
+#   <name> <space> <address> <size>
+# If the DABS was originally labelled then that shall be <name>,
+# otherwise name will be "-".  The <space> number is in decimal.
+# <address> and <size> are in byte units as unqaulified hexadecimal
+%DABS
+# %SEGMENTS Section
+# This sections enumerates the segments of the program.  Each segment
+# is described on a single line as follows:
+#    <name> <space> <link address> <file address> <size> <delta>
+# Addresses and size are in unqualified hexadecimal.  The link address
+# and size are in units of delta. The file address is in units of bytes.
+# All other numeric quantities are in decimal.
+%SEGMENTS
+udata 1 20 20 3 1
+intentry 0 4 8 D8 2
+reset_vec 0 0 0 3 2
+CommonVar 1 70 70 C 1
+config 0 8007 1000E 5 2
+# %NOTES Section
+# This section contains data of all the note-psects.  The beginning of the section
+# is indicated by %NOTES. The first line indicates the name and decimal
+# byte-length of the first note-psect, e.g.
+#   $codecov_info_hdr 16
+# Each line that follows contains the byte-data of the psect in hexadecimal as a
+# space-separated list. These lines are limited to 16 bytes of data.
+%NOTES
